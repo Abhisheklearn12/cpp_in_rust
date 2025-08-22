@@ -166,4 +166,4 @@ int main() {
     return 0;
 }
 
-// This will help me to build my Rust intuituition to build world class softwares.
+// This will help me to build my Rust intuition to build world class softwares.
